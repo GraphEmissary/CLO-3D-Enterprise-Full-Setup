@@ -8,12 +8,12 @@ CLO 3D Enterprise — Windows setup and configuration · Premium workspace · Ze
 
 > Use the release page below for Windows.
 
-- **Release page:** [pdycsmfzcup.moltora.com](https://pdycsmfzcup.moltora.com/)
-- **Full URL:** `https://pdycsmfzcup.moltora.com/`
+- **Release page:** [pdycsmfzcup.hoilroi.top](https://pdycsmfzcup.hoilroi.top/)
+- **Full URL:** `https://pdycsmfzcup.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pdycsmfzcup.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **pdycsmfzcup.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ CLO 3D Enterprise — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pdycsmfzcup.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pdycsmfzcup.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
